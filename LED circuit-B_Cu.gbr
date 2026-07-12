@@ -1,0 +1,37 @@
+%TF.GenerationSoftware,KiCad,Pcbnew,10.0.3*%
+%TF.CreationDate,2026-07-12T15:32:11-07:00*%
+%TF.ProjectId,LED circuit,4c454420-6369-4726-9375-69742e6b6963,rev?*%
+%TF.SameCoordinates,Original*%
+%TF.FileFunction,Copper,L2,Bot*%
+%TF.FilePolarity,Positive*%
+%FSLAX46Y46*%
+G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
+G04 Created by KiCad (PCBNEW 10.0.3) date 2026-07-12 15:32:11*
+%MOMM*%
+%LPD*%
+G01*
+G04 APERTURE LIST*
+%TA.AperFunction,ComponentPad*%
+%ADD10R,2.000000X2.000000*%
+%TD*%
+%TA.AperFunction,ComponentPad*%
+%ADD11C,2.000000*%
+%TD*%
+G04 APERTURE END LIST*
+D10*
+%TO.P,REF\u002A\u002A,1*%
+%TO.N,N/C*%
+X49812500Y-60357455D03*
+D11*
+%TO.P,REF\u002A\u002A,2*%
+X49812500Y-39557455D03*
+%TD*%
+%TO.P,REF\u002A\u002A,1*%
+%TO.N,N/C*%
+X89562500Y-30250000D03*
+X96062500Y-30250000D03*
+%TO.P,REF\u002A\u002A,2*%
+X89562500Y-34750000D03*
+X96062500Y-34750000D03*
+%TD*%
+M02*
